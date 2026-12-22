@@ -29,19 +29,71 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _BlockBrightness: 1
+    - _BlockDensity: 0.12
+    - _BlockScale: 113
+    - _BlockSize: 0.8
+    - _Brightness: 1
+    - _ChromaticSplit: 0.0404
     - _DistortStrength: 0.05
     - _DistortionAmount: 0.0433
     - _DistortionSpeed: 5.21
+    - _EdgeGlow: 0.6
+    - _EdgeWidth: 2.38
+    - _FacetStrength: 0.252
     - _FadeEnd: 1
     - _FadeStart: 0.806
+    - _Flicker: 0
+    - _GlitchAmount: 0.15
     - _GlitchBlockSize: 53.8
     - _GlitchColorMix: 0.048
+    - _GlitchDensity: 0.361
     - _GlitchFrequency: 14
-    - _GlitchIntensity: 0.024
+    - _GlitchIntensity: 0.479
+    - _GlitchRate: 4
+    - _GlitchSpeed: 8
     - _GlitchThreshold: 0.982
     - _HollowThreshold: 0.164
+    - _IrisAngleDeg: 15
+    - _IrisRadius: 18
+    - _IrisSides: 12.76
+    - _IrisSoftness: 0.094
+    - _IrisTwist: -0.4
+    - _MaxOpacity: 1
+    - _NoiseAmount: 0
+    - _NoiseScale: 1
+    - _OverallBrightness: 0.66
+    - _PatternIntensity: 0.901
+    - _PixelIntensity: 1.13
+    - _RimBrightness: 0.35
+    - _RimThickness: 0.25
+    - _RingBrightness: 0.15
+    - _RingCount: 3
+    - _RingIntensity: 1.25
+    - _RingSegments: 24
+    - _RingWidth: 0.012
+    - _ScanlineAmount: 0.03
+    - _ScanlineDensity: 64
+    - _ScanlineIntensity: 0.17
+    - _SegmentCount: 61.7
     - _Speed: 0.11
+    - _TearAmount: 0.228
+    - _TearDensity: 0.1
+    - _TearIntensity: 0.794
+    - _TearWidth: 12
+    - _Transition: 4
+    - _TransitionWidth: 5
     m_Colors:
+    - _AccentColor: {r: 0.09999997, g: 0.85, b: 1, a: 1}
     - _BaseColor: {r: 0, g: 0, b: 0, a: 1}
     - _GlitchColor: {r: 0.8301887, g: 0.16838734, b: 0.16838734, a: 1}
+    - _GlitchColorA: {r: 0.6132076, g: 0.020247431, b: 0.29973677, a: 1}
+    - _GlitchColorB: {r: 0, g: 0.25334537, b: 0.3490566, a: 1}
+    - _GlitchTintA: {r: 0.049999982, g: 0.9, b: 1, a: 1}
+    - _GlitchTintB: {r: 1, g: 0.14999998, b: 0.45, a: 1}
+    - _GlitchWhite: {r: 0.8, g: 0.9, b: 1, a: 1}
+    - _IrisDirection: {r: 0, g: 0, b: 1, a: 0}
+    - _VoidColor: {r: 0.001, g: 0.002, b: 0.004, a: 1}
+    - _WhiteGlitch: {r: 0.8, g: 0.9, b: 1, a: 1}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1

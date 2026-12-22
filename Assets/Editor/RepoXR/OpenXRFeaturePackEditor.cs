@@ -45,7 +45,7 @@ namespace Editor.RepoXR
                 foreach (var attr in Attribute.GetCustomAttributes(extType))
                 {
                     if (attr is not OpenXRFeatureAttribute extAttr) continue;
-                    if (!IsInteractionExtension(extAttr.Category)) continue;
+                    // if (!IsInteractionExtension(extAttr.Category)) continue;
 
                     if (!currentExts.TryGetValue(extAttr, out var extObj))
                     {

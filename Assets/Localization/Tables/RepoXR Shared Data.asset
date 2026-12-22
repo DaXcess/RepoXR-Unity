@@ -331,6 +331,34 @@ MonoBehaviour:
     m_Key: POPUP.DEV_BUILD.BODY
     m_Metadata:
       m_Items: []
+  - m_Id: 72241020400558080
+    m_Key: SETTINGS.OPTION.ROTATION_SENSITIVITY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72926273372938240
+    m_Key: SETTINGS.BOOL.HOLD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72926352871776256
+    m_Key: SETTINGS.BOOL.TOGGLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77639188422119424
+    m_Key: SETTINGS.OPTION.SIMPLIFIED_GRAPHICS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77639316486803456
+    m_Key: SETTINGS.OPTION.SIMPLIFIED_GRAPHICS.OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77639361395216384
+    m_Key: SETTINGS.OPTION.SIMPLIFIED_GRAPHICS.ON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 78568700878049280
+    m_Key: SETTINGS.OPTION.HAPTIC_STRENGTH
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

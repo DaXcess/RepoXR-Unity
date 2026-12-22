@@ -15,7 +15,8 @@ MonoBehaviour:
   m_DefaultGroup: 00f31bdc4e26b3d49add059b051c9e43
   m_currentHash:
     serializedVersion: 2
-    Hash: f6c2f4ab9d0cdbe38006bd0bf1dffdc3
+    Hash: d277b151419d8c1f0edb388df59289ac
+  m_DisableWriteTypeTree: 0
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 1
   m_CatalogRequestsTimeout: 0
@@ -62,14 +63,31 @@ MonoBehaviour:
   m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
   m_GroupAssets:
   - {fileID: 11400000, guid: 768f7be159413ea4983504fcdc2b51e5, type: 2}
+  - {fileID: 11400000, guid: 5123935808b3213458596c2382c0640b, type: 2}
+  - {fileID: 11400000, guid: d3eee6cfaeb11ea42b38ae404a3cd006, type: 2}
   - {fileID: 11400000, guid: 458fc1359da0d8c41ba3c3faf3143deb, type: 2}
   - {fileID: 11400000, guid: ef3b213b989f00f498cce731a87f51df, type: 2}
+  - {fileID: 11400000, guid: bfb44313003c98944a249207f33f739d, type: 2}
+  - {fileID: 11400000, guid: dd94cfbdd5caf1b4faebbefc7e148d1c, type: 2}
+  - {fileID: 11400000, guid: 7102981e690e99a43802b666c43665e8, type: 2}
   - {fileID: 11400000, guid: b3411f590fa3d254ab2fea2f62e73958, type: 2}
   - {fileID: 11400000, guid: f964db6d7deac8b49a6815dd0c1ad945, type: 2}
   - {fileID: 11400000, guid: 35e7054a54cec9245955f76131dfbd7d, type: 2}
   - {fileID: 11400000, guid: d347bf006312a60458aa24cc6418c5d7, type: 2}
   - {fileID: 11400000, guid: 89c45d56bfc6ad94a909a5168610f816, type: 2}
   - {fileID: 11400000, guid: 2509d01813af096479035fd454c7cfeb, type: 2}
+  - {fileID: 11400000, guid: 8a1878bd87371c345afced7c0b3b87d7, type: 2}
+  - {fileID: 11400000, guid: 0bfd4c27a8160b14caf6f33a2b9d1562, type: 2}
+  - {fileID: 11400000, guid: ea01d19745ab68c43b38cf45090bc456, type: 2}
+  - {fileID: 11400000, guid: ba097d1d08961e449bef862f2ad93661, type: 2}
+  - {fileID: 11400000, guid: c44c4dd673165e34796a3fb03a1b6322, type: 2}
+  - {fileID: 11400000, guid: 0e9ac1f74ae49c3478a54634d14985c5, type: 2}
+  - {fileID: 11400000, guid: bae37d79432261b4e8d31856ae17c734, type: 2}
+  - {fileID: 11400000, guid: dfcbcbe5976f0464ea61eae14cdd457f, type: 2}
+  - {fileID: 11400000, guid: a72fa27a386d81a44b71596a8c327874, type: 2}
+  - {fileID: 11400000, guid: 673ac288feffaf2418f02c3877b78af9, type: 2}
+  - {fileID: 11400000, guid: bbc8956c957d53a42adc1456f490cd00, type: 2}
+  - {fileID: 11400000, guid: 2c12a5ee59b6e664fa883bf08bb802c1, type: 2}
   - {fileID: 11400000, guid: d52e87199aa02774e9014a9e34731d5b, type: 2}
   m_BuildSettings:
     m_LogResourceManagerExceptions: 1
@@ -134,6 +152,23 @@ MonoBehaviour:
     - Locale-pt-PT
     - Locale-sv-SE
     - Locale-sv
+    - Locale-ar
+    - Locale-zh-CN
+    - Locale-zh-TW
+    - Locale-fr-FR
+    - Locale-de-DE
+    - Locale-it-IT
+    - Locale-ja-JP
+    - Locale-ko-KR
+    - Locale-pl-PL
+    - Locale-ru-RU
+    - Locale-es-ES
+    - Locale-es
+    - Locale-th-TH
+    - Locale-tr-TR
+    - Locale-uk-UA
+    - Locale-ar-001
+    - Locale-es-419
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 6a25d65f6612fe34e9548746e905cf01, type: 2}

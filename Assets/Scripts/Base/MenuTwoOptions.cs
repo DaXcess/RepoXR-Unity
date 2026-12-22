@@ -9,6 +9,14 @@ public class MenuTwoOptions : MonoBehaviour
 
     public string option2Text = "OFF";
 
+    [SerializeField] private MenuButton option1Button;
+
+    [SerializeField] private MenuButton option2Button;
+
+    public LocalizedAsset localizedOption1Text;
+
+    public LocalizedAsset localizedOption2Text;
+
     public RectTransform optionsBox;
 
     public RectTransform optionsBoxBehind;

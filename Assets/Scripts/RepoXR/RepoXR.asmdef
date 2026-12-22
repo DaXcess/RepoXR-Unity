@@ -6,7 +6,8 @@
         "Unity.TextMeshPro",
         "Unity.Animation.Rigging",
         "Unity.Postprocessing.Runtime",
-        "Unity.XR.OpenXR"
+        "Unity.XR.OpenXR",
+        "Unity.XR.Interaction.Toolkit"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

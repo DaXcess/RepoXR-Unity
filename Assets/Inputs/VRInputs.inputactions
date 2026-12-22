@@ -1,4 +1,5 @@
 {
+    "version": 1,
     "name": "VRInputs",
     "maps": [
         {
@@ -12,61 +13,68 @@
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": true
+                    "initialStateCheck": true,
+                    "priority": 0
                 },
                 {
                     "name": "Jump",
                     "type": "Button",
                     "id": "db71059c-3513-4725-b0b6-fd25135005f8",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Interact",
                     "type": "Button",
                     "id": "c47452f2-b85f-4cc7-b893-47b554174c66",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Push",
                     "type": "Value",
                     "id": "62806eee-413c-474a-812f-6e6dbff94f71",
                     "expectedControlType": "Axis",
-                    "processors": "",
+                    "processors": "AxisDeadzone(min=0.2,max=1)",
                     "interactions": "",
-                    "initialStateCheck": true
+                    "initialStateCheck": true,
+                    "priority": 0
                 },
                 {
                     "name": "Pull",
                     "type": "Value",
                     "id": "ed4d185e-ef04-41d3-9a97-d4f34e330ae4",
                     "expectedControlType": "Axis",
-                    "processors": "",
+                    "processors": "AxisDeadzone(min=0.2,max=1)",
                     "interactions": "",
-                    "initialStateCheck": true
+                    "initialStateCheck": true,
+                    "priority": 0
                 },
                 {
                     "name": "Menu",
                     "type": "Button",
                     "id": "b4342222-ac86-404c-aa75-d31b9a6ffc7f",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Chat",
                     "type": "Button",
                     "id": "daf1c2db-c45a-4dad-b696-82e788ad6e3f",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "ChatDelete",
@@ -75,16 +83,18 @@
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Map",
                     "type": "Button",
                     "id": "541c1eb5-a3ae-4362-b18a-63b869a83968",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Confirm",
@@ -93,25 +103,28 @@
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Grab",
-                    "type": "Button",
+                    "type": "Value",
                     "id": "b227736d-e5a4-4868-9d64-da7215411777",
-                    "expectedControlType": "",
+                    "expectedControlType": "Axis",
                     "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
+                    "interactions": "Press(pressPoint=0.8)",
+                    "initialStateCheck": true,
+                    "priority": 0
                 },
                 {
                     "name": "Rotate",
                     "type": "Button",
                     "id": "c6495723-fe09-453f-a1b2-7ca2d290bba7",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Rotation",
@@ -120,34 +133,38 @@
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": true
+                    "initialStateCheck": true,
+                    "priority": 0
                 },
                 {
                     "name": "Crouch",
                     "type": "Button",
                     "id": "623836b9-9fa2-4a87-b314-eb15ad0c19c4",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Tumble",
                     "type": "Button",
                     "id": "fbf98589-db4a-493d-8c02-c1604e781210",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Sprint",
-                    "type": "Button",
+                    "type": "Value",
                     "id": "9a7c9547-6018-4abe-a2c8-77e585b69e98",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "Axis",
                     "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
+                    "interactions": "Press(pressPoint=0.8)",
+                    "initialStateCheck": true,
+                    "priority": 0
                 },
                 {
                     "name": "Scroll",
@@ -156,196 +173,228 @@
                     "expectedControlType": "Axis",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": true
+                    "initialStateCheck": true,
+                    "priority": 0
                 },
                 {
                     "name": "Back",
                     "type": "Button",
                     "id": "02ab8d8e-8a6c-4bda-bdb5-f230a914f8e1",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "BackEditor",
                     "type": "Button",
                     "id": "987a1701-c46e-40d3-b488-071dce0654af",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "UITabLeft",
+                    "type": "Value",
+                    "id": "9ca8a847-d0d7-47e9-bba5-de175d002a89",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "Press(pressPoint=0.8)",
+                    "initialStateCheck": true,
+                    "priority": 0
+                },
+                {
+                    "name": "UITabRight",
+                    "type": "Value",
+                    "id": "b227438a-2f32-4ecb-8131-15ca540642f0",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "Press(pressPoint=0.8)",
+                    "initialStateCheck": true,
+                    "priority": 0
                 },
                 {
                     "name": "SpectateNext",
                     "type": "Button",
                     "id": "1196a535-0a2a-4ed6-a8d1-b5a6ec348275",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "SpectatePrevious",
                     "type": "Button",
                     "id": "b50e28b0-c698-49e7-854f-8d97ab4b3bc9",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "PushToTalk",
                     "type": "Button",
                     "id": "7768ccff-dcb7-459c-abef-b09063b42c8e",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "ToggleMute",
                     "type": "Button",
                     "id": "53cfc20b-2c8e-4da0-a659-27b722bbb1c8",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "ResetHeight",
                     "type": "Button",
                     "id": "32ad7875-c72a-46a2-ba15-53b6549f25fb",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Turn",
                     "type": "Value",
                     "id": "964cfc9f-becf-4f61-ae44-9ee346ee90ab",
                     "expectedControlType": "Axis",
-                    "processors": "",
+                    "processors": "AxisDeadzone(min=0.25,max=1)",
                     "interactions": "",
-                    "initialStateCheck": true
+                    "initialStateCheck": true,
+                    "priority": 0
                 },
                 {
                     "name": "MapGrabRight",
                     "type": "Button",
                     "id": "1e4e32b4-2d12-4a29-bdb5-b2b2f1683c8c",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "MapGrabLeft",
                     "type": "Button",
                     "id": "0ade76ae-c806-4696-84d1-6d6b87a2ab75",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Inventory1",
                     "type": "Button",
                     "id": "83065d52-4e87-4491-915f-ccf917d49f10",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Inventory2",
                     "type": "Button",
                     "id": "1c6a224a-00c5-440f-906f-be3fad4edcda",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Inventory3",
                     "type": "Button",
                     "id": "5eef9407-1484-4895-9fbf-bbb18726d9c2",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Expression1",
                     "type": "Button",
                     "id": "2d31482c-76fb-4d32-b30c-45810abc8063",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Expression2",
                     "type": "Button",
                     "id": "f056e301-df32-4ec7-b525-3f2c15daa3cd",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Expression3",
                     "type": "Button",
                     "id": "6d74538c-5f00-4560-bef6-69fac2747d13",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Expression4",
                     "type": "Button",
                     "id": "f2c7a887-39de-4f4c-ad1c-3ec98d889825",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Expression5",
                     "type": "Button",
                     "id": "6aae43df-e3a4-4c1c-9a1d-a8c5fc1d57f1",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
                     "name": "Expression6",
                     "type": "Button",
                     "id": "19743eb0-76f2-42df-984f-43c4b7a3ac6c",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 },
                 {
-                    "name": "ExpressionLeft",
-                    "type": "Button",
-                    "id": "28e97183-8260-4486-a979-ae5997ab7903",
-                    "expectedControlType": "Button",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
-                },
-                {
-                    "name": "ExpressionRight",
+                    "name": "ExpressionWheel",
                     "type": "Button",
                     "id": "a8b0d6cc-eddc-47eb-8914-68c48ceac718",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -356,6 +405,17 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest",
+                    "action": "Movement",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e8da5dd8-269b-48ff-b407-811f14fe782d",
+                    "path": "<SteamFrameController>{LeftHand}/thumbstick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Steam Frame",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -373,11 +433,22 @@
                 },
                 {
                     "name": "",
-                    "id": "c4698e84-f9fd-43b8-bc51-2152933357b5",
-                    "path": "<XRController>{RightHand}/gripButton",
+                    "id": "a485e05c-f220-4aa6-a5ab-73ffc74880f3",
+                    "path": "<XRController>{RightHand}/{FaceButtonBottom}",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest",
+                    "groups": ";Steam Frame",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c4698e84-f9fd-43b8-bc51-2152933357b5",
+                    "path": "<XRController>{RightHand}/gripPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest;Steam Frame",
                     "action": "Interact",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -395,11 +466,33 @@
                 },
                 {
                     "name": "",
+                    "id": "8ca070ef-6585-4269-a1b0-dd7ef43a3941",
+                    "path": "<SteamFrameController>{RightHand}/thumbstick/up",
+                    "interactions": "",
+                    "processors": "AxisDeadzone",
+                    "groups": "Steam Frame",
+                    "action": "Push",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "9a42fc03-eea5-4f5b-a7e7-a14971c46bf0",
                     "path": "<XRController>{RightHand}/primary2DAxis/down",
                     "interactions": "",
                     "processors": "AxisDeadzone",
                     "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest",
+                    "action": "Pull",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9d3f57db-4713-4f3f-abc7-b4a3a4a01761",
+                    "path": "<SteamFrameController>{RightHand}/thumbstick/down",
+                    "interactions": "",
+                    "processors": "AxisDeadzone",
+                    "groups": "Steam Frame",
                     "action": "Pull",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -417,6 +510,17 @@
                 },
                 {
                     "name": "",
+                    "id": "1f3cc283-60ad-4e1a-a3bb-b17fa5fcfdfb",
+                    "path": "<SteamFrameController>{RightHand}/menu",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Steam Frame",
+                    "action": "Menu",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "e1adb904-b5aa-432d-b742-6dd02a4fa5f4",
                     "path": "<XRController>{LeftHand}/{primary2DAxisClick}",
                     "interactions": "",
@@ -428,22 +532,33 @@
                 },
                 {
                     "name": "",
+                    "id": "b7d26ce6-9914-4961-9df5-f5e6b891e768",
+                    "path": "<SteamFrameController>{LeftHand}/thumbstickClicked",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Steam Frame",
+                    "action": "Chat",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "8f83568c-5378-4d07-accc-3964c5be4f3e",
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;Meta Quest;WMR;Valve Index;HTC Vive;HP Reverb",
+                    "groups": "Oculus;Meta Quest;WMR;Valve Index;HTC Vive;HP Reverb;Steam Frame",
                     "action": "Map",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "95103c8c-cfcf-46ea-b2f1-7edd78da39a5",
-                    "path": "<XRController>{RightHand}/triggerPressed",
+                    "id": "f2821eec-7886-426e-9c0b-0bbd1708b399",
+                    "path": "<XRController>{RightHand}/{Trigger}",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest",
+                    "groups": ";Steam Frame;Meta Quest;WMR;Valve Index;HTC Vive;HP Reverb;Oculus",
                     "action": "Grab",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -454,7 +569,7 @@
                     "path": "<XRController>{LeftHand}/gripButton",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest;Steam Frame",
                     "action": "Rotate",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -472,11 +587,22 @@
                 },
                 {
                     "name": "",
+                    "id": "ff654deb-8ab8-4959-bc1c-671c82b6b3eb",
+                    "path": "<SteamFrameController>{RightHand}/thumbstickClicked",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Steam Frame",
+                    "action": "Crouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "d35db145-e512-4fde-8614-6f7bb0606a1d",
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest;Steam Frame",
                     "action": "ChatDelete",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -494,11 +620,22 @@
                 },
                 {
                     "name": "",
-                    "id": "fa6bfa63-b04e-441c-8c78-587ace02bd74",
-                    "path": "<XRController>{LeftHand}/triggerPressed",
+                    "id": "c2f1e1b4-a9a9-4c9b-a7f3-a7a950e16782",
+                    "path": "<SteamFrameController>{RightHand}/faceButtonInside",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest",
+                    "groups": ";Steam Frame",
+                    "action": "Tumble",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "fa6bfa63-b04e-441c-8c78-587ace02bd74",
+                    "path": "<XRController>{LeftHand}/{Trigger}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest;Steam Frame",
                     "action": "Sprint",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -509,7 +646,7 @@
                     "path": "<XRController>{RightHand}/primary2DAxis/y",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;Meta Quest;WMR",
+                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;Meta Quest;WMR;Steam Frame",
                     "action": "Scroll",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -520,7 +657,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Meta Quest;WMR;Valve Index",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Meta Quest;WMR;Valve Index;Steam Frame",
                     "action": "Back",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -531,7 +668,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest;Steam Frame",
                     "action": "BackEditor",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -549,6 +686,17 @@
                 },
                 {
                     "name": "",
+                    "id": "a39d196d-76a8-4264-9e3b-5f4f28415e08",
+                    "path": "<SteamFrameController>{RightHand}/shoulder",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Steam Frame",
+                    "action": "SpectateNext",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "60262e8f-e77c-42e2-8d18-0b4a6775d819",
                     "path": "<XRController>{LeftHand}/triggerPressed",
                     "interactions": "",
@@ -560,11 +708,22 @@
                 },
                 {
                     "name": "",
+                    "id": "d3f8bfee-f173-46e8-a704-a8e1d4eede56",
+                    "path": "<SteamFrameController>{LeftHand}/shoulder",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Steam Frame",
+                    "action": "SpectatePrevious",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "a2103c0e-81c3-44da-87ec-0c024c48f5ea",
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;Valve Index;HTC Vive;WMR;Meta Quest",
+                    "groups": "Oculus;HP Reverb;Valve Index;HTC Vive;WMR;Meta Quest;Steam Frame",
                     "action": "PushToTalk",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -575,7 +734,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;WMR;Valve Index;Meta Quest",
+                    "groups": "Oculus;HP Reverb;HTC Vive;WMR;Valve Index;Meta Quest;Steam Frame",
                     "action": "Inventory1",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -586,7 +745,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest;Steam Frame",
                     "action": "Inventory2",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -597,7 +756,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest;Steam Frame",
                     "action": "Inventory3",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -608,7 +767,7 @@
                     "path": "<XRController>{RightHand}/primary2DAxis",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;Valve Index;HTC Vive;HP Reverb;WMR;Meta Quest",
+                    "groups": "Oculus;Valve Index;HTC Vive;HP Reverb;WMR;Meta Quest;Steam Frame",
                     "action": "Rotation",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -625,11 +784,22 @@
                     "isPartOfComposite": false
                 },
                 {
+                    "name": "",
+                    "id": "e8a1af7c-d5dc-48cc-b603-7d037f29c03f",
+                    "path": "<SteamFrameController>{RightHand}/faceButtonTop",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Steam Frame",
+                    "action": "ResetHeight",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
                     "name": "1D Axis",
                     "id": "8b60cf8d-46a7-4a20-8e9d-b4b9b4661dfd",
                     "path": "1DAxis",
                     "interactions": "",
-                    "processors": "AxisDeadzone(min=0.25,max=1)",
+                    "processors": "",
                     "groups": "",
                     "action": "Turn",
                     "isComposite": true,
@@ -658,12 +828,45 @@
                     "isPartOfComposite": true
                 },
                 {
-                    "name": "",
-                    "id": "37a58ac9-cd38-41cb-b43c-52230b74e4e2",
-                    "path": "<XRController>{RightHand}/gripButton",
+                    "name": "1D Axis",
+                    "id": "5d80983f-092c-405f-b16c-57584b8391ec",
+                    "path": "1DAxis",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest",
+                    "groups": "",
+                    "action": "Turn",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "negative",
+                    "id": "3d2d34eb-53b9-4e6d-9509-cbd2c970e685",
+                    "path": "<SteamFrameController>{RightHand}/thumbstick/left",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Steam Frame",
+                    "action": "Turn",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "positive",
+                    "id": "3ba321bf-6fab-4519-9ca0-833646b4ed22",
+                    "path": "<SteamFrameController>{RightHand}/thumbstick/right",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Turn",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "",
+                    "id": "37a58ac9-cd38-41cb-b43c-52230b74e4e2",
+                    "path": "<XRController>{RightHand}/gripPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest;Steam Frame",
                     "action": "MapGrabRight",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -671,10 +874,10 @@
                 {
                     "name": "",
                     "id": "59b556c7-48eb-42bc-b284-969e6913289d",
-                    "path": "<XRController>{LeftHand}/gripButton",
+                    "path": "<XRController>{LeftHand}/gripPressed",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest",
+                    "groups": "Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest;Steam Frame",
                     "action": "MapGrabLeft",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -685,7 +888,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR;Steam Frame",
                     "action": "Expression1",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -696,7 +899,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR;Steam Frame",
                     "action": "Expression2",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -707,7 +910,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR;Steam Frame",
                     "action": "Expression3",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -718,7 +921,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR;Steam Frame",
                     "action": "Expression4",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -729,7 +932,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR;Steam Frame",
                     "action": "Expression5",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -740,30 +943,8 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;Meta Quest;WMR;Steam Frame",
                     "action": "Expression6",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "2d509c6a-f131-4489-a59b-0dc96e5eeaa7",
-                    "path": "<XRController>{LeftHand}/triggerPressed",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;WMR;Valve Index;Meta Quest",
-                    "action": "ExpressionLeft",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "3ccbd455-4dd9-4be4-9fc2-eec5875d478e",
-                    "path": "<XRController>{RightHand}/triggerPressed",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Oculus;HP Reverb;Valve Index;HTC Vive;WMR;Meta Quest",
-                    "action": "ExpressionRight",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -773,7 +954,7 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest",
+                    "groups": "Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest;Steam Frame",
                     "action": "ToggleMute",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -784,8 +965,41 @@
                     "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";Oculus;HP Reverb;HTC Vive;WMR;Valve Index;Steam Frame;Meta Quest",
                     "action": "Confirm",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e51f8664-7408-400f-ab30-4811a3d18b5e",
+                    "path": "<XRController>{LeftHand}/{GripButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Oculus;Valve Index;HP Reverb;HTC Vive;WMR;Meta Quest;Steam Frame",
+                    "action": "UITabLeft",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "df254a3c-5037-40dd-a9a8-9ca8e53eff68",
+                    "path": "<XRController>{RightHand}/{GripButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest;Steam Frame",
+                    "action": "UITabRight",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b45766c2-23a4-4113-8f46-2e2214aae834",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Oculus;HP Reverb;HTC Vive;Valve Index;WMR;Meta Quest;Steam Frame",
+                    "action": "ExpressionWheel",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
@@ -884,6 +1098,22 @@
                 },
                 {
                     "devicePath": "<QuestProTouchController>{RightHand}/{Device}",
+                    "isOptional": false,
+                    "isOR": false
+                }
+            ]
+        },
+        {
+            "name": "Steam Frame",
+            "bindingGroup": "Steam Frame",
+            "devices": [
+                {
+                    "devicePath": "<SteamFrameController>{LeftHand}/{Device}",
+                    "isOptional": false,
+                    "isOR": false
+                },
+                {
+                    "devicePath": "<SteamFrameController>{RightHand}/{Device}",
                     "isOptional": false,
                     "isOR": false
                 }

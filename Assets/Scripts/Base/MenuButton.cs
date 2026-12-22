@@ -17,11 +17,17 @@ public class MenuButton : MonoBehaviour
 
 	public bool holdLogic = true;
 
+    public bool resizeButton = true;
+
+    public bool autoRightToLeftAdjustment = true;
+
+    public float maxWidth = float.PositiveInfinity;
+
 	public bool hasHold;
 
-	private MenuPage parentPage;
-
 	public bool middleAlignFix;
+
+    public bool middleAutoResize = true;
 
 	public bool customColors;
 

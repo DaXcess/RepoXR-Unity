@@ -107,7 +107,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 22088557366599680
-    m_Localized: VR Presence
+    m_Localized: Discord Presence
     m_Metadata:
       m_Items: []
   - m_Id: 22088697208889344
@@ -271,7 +271,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 22128502194036736
-    m_Localized: Map Vignette
+    m_Localized: Level Vignette
     m_Metadata:
       m_Items: []
   - m_Id: 22128835309854720
@@ -358,6 +358,34 @@ MonoBehaviour:
 
       Enter
       with caution.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72241020400558080
+    m_Localized: Rotation Sensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72926352871776256
+    m_Localized: Toggle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72926273372938240
+    m_Localized: Hold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77639188422119424
+    m_Localized: Simplified Graphics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77639316486803456
+    m_Localized: Off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77639361395216384
+    m_Localized: On
+    m_Metadata:
+      m_Items: []
+  - m_Id: 78568700878049280
+    m_Localized: Haptic Strength
     m_Metadata:
       m_Items: []
   references:

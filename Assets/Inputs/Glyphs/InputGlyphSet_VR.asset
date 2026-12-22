@@ -1,0 +1,394 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c1c458a05e851d4a9c8f9a496d92790, type: 3}
+  m_Name: InputGlyphSet_VR
+  m_EditorClassIdentifier: Assembly-CSharp::InputGlyphSet
+  deviceType: 6
+  spriteAsset: {fileID: 11400000, guid: 393ff80fc457a764593e5710343a23af, type: 2}
+  spriteAssetName: Glyphs_VR
+  entries:
+  - glyphName: controller_frame_left
+    sprite: {fileID: -2090490843, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_frame_left_letter
+    sprite: {fileID: -444926433, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_frame_right
+    sprite: {fileID: -1288646825, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_frame_right_letter
+    sprite: {fileID: -88702595, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_index_left
+    sprite: {fileID: 1177835726, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_index_right
+    sprite: {fileID: -893434917, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_quest_left
+    sprite: {fileID: 547847262, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_quest_left_letter
+    sprite: {fileID: 510023697, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_quest_right
+    sprite: {fileID: 2005907181, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_quest_right_letter
+    sprite: {fileID: 1445176975, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_quest_touch_plus_left
+    sprite: {fileID: -1639812463, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_quest_touch_plus_left_letter
+    sprite: {fileID: 1794097820, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_quest_touch_plus_right
+    sprite: {fileID: 820792795, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: controller_quest_touch_plus_right_letter
+    sprite: {fileID: -612064071, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_a
+    sprite: {fileID: -352128730, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_a_outline
+    sprite: {fileID: -609261698, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_b
+    sprite: {fileID: 1735584331, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_b_outline
+    sprite: {fileID: 665124090, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_l1
+    sprite: {fileID: 1212180505, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_l1_outline
+    sprite: {fileID: -1737213301, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_l2
+    sprite: {fileID: -309082970, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_l2_outline
+    sprite: {fileID: 1112750328, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_options
+    sprite: {fileID: 1191234958, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_options_outline
+    sprite: {fileID: -1151590698, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_r1
+    sprite: {fileID: 540510846, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_r1_outline
+    sprite: {fileID: 405059090, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_r2
+    sprite: {fileID: 27050814, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_r2_outline
+    sprite: {fileID: 473431646, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_view
+    sprite: {fileID: -1850916041, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_view_outline
+    sprite: {fileID: -546787698, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_x
+    sprite: {fileID: 425905581, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_x_outline
+    sprite: {fileID: 1660326919, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_y
+    sprite: {fileID: 1854956227, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_button_y_outline
+    sprite: {fileID: -1245458741, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad
+    sprite: {fileID: -1358908305, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_all
+    sprite: {fileID: 1909229272, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_down
+    sprite: {fileID: 336284470, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_down_outline
+    sprite: {fileID: 465849819, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_horizontal
+    sprite: {fileID: 606251109, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_horizontal_outline
+    sprite: {fileID: -1789509371, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_left
+    sprite: {fileID: -597877667, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_left_outline
+    sprite: {fileID: 920003713, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_none
+    sprite: {fileID: -1526536501, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_right
+    sprite: {fileID: -1263989952, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_right_outline
+    sprite: {fileID: 1705242001, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_up
+    sprite: {fileID: -504606987, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_up_outline
+    sprite: {fileID: -644043560, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_vertical
+    sprite: {fileID: -615466047, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_dpad_vertical_outline
+    sprite: {fileID: 1326627206, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_icon
+    sprite: {fileID: -1975581730, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_icon_outline
+    sprite: {fileID: 1613673494, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_lg
+    sprite: {fileID: -1951348695, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_lg_outline
+    sprite: {fileID: -39363736, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_rg
+    sprite: {fileID: 1145305492, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_rg_outline
+    sprite: {fileID: -1678292288, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_l
+    sprite: {fileID: 549425831, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_l_down
+    sprite: {fileID: -1438802496, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_l_horizontal
+    sprite: {fileID: -454339134, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_l_left
+    sprite: {fileID: 167585138, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_l_press
+    sprite: {fileID: 949543803, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_l_right
+    sprite: {fileID: -1330458643, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_l_up
+    sprite: {fileID: 387789410, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_l_vertical
+    sprite: {fileID: -1591979322, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_r
+    sprite: {fileID: 127797808, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_r_down
+    sprite: {fileID: -1188266782, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_r_horizontal
+    sprite: {fileID: 501118601, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_r_left
+    sprite: {fileID: -1462889127, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_r_press
+    sprite: {fileID: 2079808041, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_r_right
+    sprite: {fileID: -756780695, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_r_up
+    sprite: {fileID: 938746152, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_r_vertical
+    sprite: {fileID: -553080636, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_side_l
+    sprite: {fileID: -288125660, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_side_r
+    sprite: {fileID: -1489055219, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_top_l
+    sprite: {fileID: -249115718, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: frame_stick_top_r
+    sprite: {fileID: 1795572917, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button
+    sprite: {fileID: 943220503, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_circle
+    sprite: {fileID: -1339248612, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_circle_fill
+    sprite: {fileID: -2016545134, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_circle_outline
+    sprite: {fileID: 1234016627, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_finger
+    sprite: {fileID: 1220304704, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_finger_pressed
+    sprite: {fileID: -1253733988, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_pressed
+    sprite: {fileID: -771393463, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_square
+    sprite: {fileID: -1017406747, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_square_fill
+    sprite: {fileID: -1282958358, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_square_outline
+    sprite: {fileID: 1921203425, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_trigger_a
+    sprite: {fileID: 2101709533, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_trigger_a_fill
+    sprite: {fileID: 189554633, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_trigger_a_outline
+    sprite: {fileID: 1738571549, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_trigger_b
+    sprite: {fileID: 122394773, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_trigger_b_fill
+    sprite: {fileID: 106972229, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_trigger_b_outline
+    sprite: {fileID: 1148974081, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_trigger_c
+    sprite: {fileID: 458553561, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_trigger_c_fill
+    sprite: {fileID: -417848110, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_button_trigger_c_outline
+    sprite: {fileID: -1517500035, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_joystick
+    sprite: {fileID: 815050077, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_joystick_horizontal
+    sprite: {fileID: 1394871836, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_joystick_left
+    sprite: {fileID: -1380589362, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_joystick_red
+    sprite: {fileID: -1704806497, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_joystick_red_horizontal
+    sprite: {fileID: -914621712, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_joystick_red_left
+    sprite: {fileID: 666775502, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_joystick_red_right
+    sprite: {fileID: -693261257, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_joystick_right
+    sprite: {fileID: 1358703926, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_stick
+    sprite: {fileID: 1003963190, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_stick_down
+    sprite: {fileID: -148003863, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_stick_horizontal
+    sprite: {fileID: 281172451, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_stick_left
+    sprite: {fileID: 378489138, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_stick_press
+    sprite: {fileID: 1788725844, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_stick_right
+    sprite: {fileID: -1298966118, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_stick_up
+    sprite: {fileID: -973865793, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: generic_stick_vertical
+    sprite: {fileID: 344345573, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_button
+    sprite: {fileID: -1409362347, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_button_a
+    sprite: {fileID: 1045641378, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_button_a_outline
+    sprite: {fileID: -1063789032, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_button_b
+    sprite: {fileID: -915352394, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_button_b_outline
+    sprite: {fileID: -2018695443, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_button_outline
+    sprite: {fileID: -867217574, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_lt
+    sprite: {fileID: 1972828782, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_lt_outline
+    sprite: {fileID: 409672724, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_rt
+    sprite: {fileID: 760684704, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_rt_outline
+    sprite: {fileID: -1788631060, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_l
+    sprite: {fileID: 955309576, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_l_down
+    sprite: {fileID: 441490440, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_l_horizontal
+    sprite: {fileID: -1683092472, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_l_left
+    sprite: {fileID: -1031342363, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_l_press
+    sprite: {fileID: 391931756, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_l_right
+    sprite: {fileID: 2071977476, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_l_up
+    sprite: {fileID: 1889713516, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_l_vertical
+    sprite: {fileID: -21588263, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_r
+    sprite: {fileID: 132437316, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_r_down
+    sprite: {fileID: 1967144115, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_r_horizontal
+    sprite: {fileID: 2092009256, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_r_left
+    sprite: {fileID: 862755408, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_r_press
+    sprite: {fileID: -1456739333, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_r_right
+    sprite: {fileID: 794799029, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_r_up
+    sprite: {fileID: 447768517, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_r_vertical
+    sprite: {fileID: -1083948958, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_side_l
+    sprite: {fileID: 1407693961, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_side_r
+    sprite: {fileID: -1073724290, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_top_l
+    sprite: {fileID: 925033612, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_stick_top_r
+    sprite: {fileID: 1065258797, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_track
+    sprite: {fileID: 1516805459, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_track_down
+    sprite: {fileID: -86390064, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_track_press
+    sprite: {fileID: -125918216, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_track_scroll
+    sprite: {fileID: -797524217, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: index_track_up
+    sprite: {fileID: 805072399, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_a
+    sprite: {fileID: 2130875527, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_a_outline
+    sprite: {fileID: 1936076075, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_b
+    sprite: {fileID: 2072070573, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_b_outline
+    sprite: {fileID: 677016720, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_menu
+    sprite: {fileID: -1092830901, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_menu_outline
+    sprite: {fileID: 546324167, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_meta
+    sprite: {fileID: 2016773564, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_meta_outline
+    sprite: {fileID: 337783504, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_oculus
+    sprite: {fileID: 1446185579, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_oculus_outline
+    sprite: {fileID: -2051853714, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_x
+    sprite: {fileID: -1342705828, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_x_outline
+    sprite: {fileID: -2004514081, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_y
+    sprite: {fileID: -1302433060, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_button_y_outline
+    sprite: {fileID: 1853257376, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_grip_left
+    sprite: {fileID: 204948883, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_grip_left_outline
+    sprite: {fileID: 1104437778, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_grip_right
+    sprite: {fileID: 1233598551, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_grip_right_outline
+    sprite: {fileID: 227856211, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_l
+    sprite: {fileID: -467534440, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_l_down
+    sprite: {fileID: -118607857, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_l_horizontal
+    sprite: {fileID: 1589800467, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_l_left
+    sprite: {fileID: -1995437688, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_l_press
+    sprite: {fileID: 841460408, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_l_right
+    sprite: {fileID: -36951440, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_l_up
+    sprite: {fileID: 618755934, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_l_vertical
+    sprite: {fileID: -1576573538, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_r
+    sprite: {fileID: -1145285430, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_r_down
+    sprite: {fileID: 2040277490, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_r_horizontal
+    sprite: {fileID: 2097299139, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_r_left
+    sprite: {fileID: 1014267822, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_r_press
+    sprite: {fileID: -103124735, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_r_right
+    sprite: {fileID: -1660276050, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_r_up
+    sprite: {fileID: -773590541, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_r_vertical
+    sprite: {fileID: 1887463531, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_side_l
+    sprite: {fileID: 1496574450, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_side_r
+    sprite: {fileID: 1507800750, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_top_l
+    sprite: {fileID: -827929280, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_stick_top_r
+    sprite: {fileID: 138058785, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_trigger_left
+    sprite: {fileID: -353950019, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_trigger_left_outline
+    sprite: {fileID: 597759851, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_trigger_right
+    sprite: {fileID: 1876378726, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: quest_trigger_right_outline
+    sprite: {fileID: -814575286, guid: 021bb1db10b168942b133d267de5acec, type: 3}
+  - glyphName: switch_stick_side
+    sprite: {fileID: -312525794, guid: 021bb1db10b168942b133d267de5acec, type: 3}
