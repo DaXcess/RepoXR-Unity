@@ -226,6 +226,16 @@
                     "interactions": "",
                     "initialStateCheck": true,
                     "priority": 0
+                },
+                {
+                    "name": "Angular Velocity",
+                    "type": "Value",
+                    "id": "2dd9ee00-9e2e-4e7a-9b3c-d725fec296a5",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -393,6 +403,17 @@
                     "action": "Activate Value",
                     "isComposite": false,
                     "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "80fe8499-c285-43ab-9996-24b57c3be5bf",
+                    "path": "<XRController>{LeftHand}/devicePose/angularVelocity",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Angular Velocity",
+                    "isComposite": false,
+                    "isPartOfComposite": false
                 }
             ]
         },
@@ -545,6 +566,16 @@
                     "type": "Value",
                     "id": "49feff0f-5af0-456c-905d-35ae1225de45",
                     "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                },
+                {
+                    "name": "Angular Velocity",
+                    "type": "Value",
+                    "id": "38ccc6c1-981a-46d1-8e82-92c1fff263ab",
+                    "expectedControlType": "Vector3",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true,
@@ -714,6 +745,17 @@
                     "processors": "ScaleVector2(x=0),StickDeadzone(min=0.125,max=0.925)",
                     "groups": "",
                     "action": "Scale Delta",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9740e654-2558-48c8-8803-ce2ea5497149",
+                    "path": "<XRController>{RightHand}/devicePose/angularVelocity",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Angular Velocity",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
