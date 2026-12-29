@@ -82,11 +82,6 @@ MonoBehaviour:
     m_Localized: Renderizado
     m_Metadata:
       m_Items: []
-  - m_Id: 6994638397440
-    m_Localized: "Presiona y mant\xE9n el bot\xF3n de [chat] para abrir la rueda
-      de expresiones. \xA1Incluso puedes mezclar!"
-    m_Metadata:
-      m_Items: []
   - m_Id: 6759971282944
     m_Localized: "\xA1Usa [grab] mientras mantienes tu mano derecha sobre un \xEDtem
       en tu inventario y vac\xEDa todos los huecos para llenar la barra de progreso!"

@@ -653,17 +653,6 @@
                 },
                 {
                     "name": "",
-                    "id": "34f26fad-43f3-4b31-ba09-5c9ff376ce3f",
-                    "path": "",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Oculus;HP Reverb;HTC Vive;Meta Quest;WMR;Valve Index;Steam Frame",
-                    "action": "Back",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "d413fb88-076a-49eb-af43-8e17a5b5a0bf",
                     "path": "",
                     "interactions": "",

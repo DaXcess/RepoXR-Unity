@@ -260,11 +260,6 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 9048d6bacc499c547b48bc880646ac10
-    m_Address: LocalizedAsset XR - TUTORIAL.EXPRESSIONS.TEXT
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 913d011fdb7115e4685144b4b8d84bc3
     m_Address: LocalizedAsset XR - SETTINGS.OPTION.MOVEMENT_MODE
     m_ReadOnly: 0

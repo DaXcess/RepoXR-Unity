@@ -79,10 +79,6 @@ MonoBehaviour:
     m_Key: SETTINGS.VR_SETTINGS.RENDERING
     m_Metadata:
       m_Items: []
-  - m_Id: 6994638397440
-    m_Key: TUTORIAL.EXPRESSIONS.TEXT
-    m_Metadata:
-      m_Items: []
   - m_Id: 6759971282944
     m_Key: TUTORIAL.INVENTORY_EMPTY.DUMMY_TEXT
     m_Metadata:

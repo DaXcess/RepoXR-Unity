@@ -63,25 +63,39 @@ Material:
     m_Floats:
     - _BUILTIN_QueueControl: 0
     - _BUILTIN_QueueOffset: 0
+    - _BaseEdgeIntensity: 0
+    - _BracketLength: 0.25
     - _BumpScale: 1
     - _Cutoff: 0.5
     - _DashDensity: 10
     - _DashLength: 5
     - _DashSpeed: 1
     - _DetailNormalMapScale: 1
+    - _DotLength: 0.075
+    - _DotSpacing: 0.16
     - _DstBlend: 0
+    - _EdgeIntensity: 1.2
     - _EdgeThickness: 0.02
-    - _EdgeWidth: 0.0373
+    - _EdgeWidth: 0.0297
     - _GlossMapScale: 1
     - _Glossiness: 0.5
     - _GlossyReflections: 1
+    - _MaxIntensity: 1.5
     - _Metallic: 0
+    - _MinIntensity: 0.55
     - _Mode: 0
     - _OcclusionStrength: 1
     - _OutlineWidth: 0.0544
     - _Parallax: 0.02
+    - _PulseIntensity: 2.14
+    - _PulseLength: 0.537
+    - _PulseSpeed: 5
+    - _ScanIntensity: 1.5
+    - _ScanSpeed: 0.8
+    - _ScanWidth: 0.35
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
+    - _Speed: 0.2
     - _SrcBlend: 1
     - _Transparency: 0.702
     - _UVSec: 0
@@ -91,5 +105,7 @@ Material:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EdgeColor: {r: 1, g: 0.8627451, b: 0, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _FillColor: {r: 0.09999997, g: 0.7, b: 1, a: 0.055}
     - _OutlineColor: {r: 0.8679245, g: 0.28248486, b: 0.28248486, a: 1}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
